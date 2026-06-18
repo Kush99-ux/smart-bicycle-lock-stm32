@@ -1,0 +1,13 @@
+Debug/
+.settings/
+
+*.elf
+*.map
+*.hex
+*.bin
+
+.vscode/
+.idea/
+
+Thumbs.db
+.DS_Store
